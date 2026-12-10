@@ -22,9 +22,9 @@
   "homepage": "https://iiogurt.github.io/Pichonkun-platformer/",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.14.0",
-    "globals": "^17.14.0",
-    "puppeteer-core": "^25.17.0"
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
+    "puppeteer-core": "^26.0.0"
   },
   "private": true,
   "license": "MIT",
